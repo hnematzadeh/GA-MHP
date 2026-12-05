@@ -16,19 +16,6 @@ Implementation and benchmarking code for **GA-MHP** (Genetic Algorithm and Manif
 3. **GA Neighborhood Discovery:** Candidate neighbor sets of size $m$ (`m = 4` in the default script) are evolved using tournament selection, crossover, single-gene mutation, elitism, and early stopping (`patience = 20`), recording cumulative fitness evaluations (NFA).
 4. **Hypergraph Construction & Evaluation:** Discovered neighborhoods form a vertex-by-hyperedge incidence structure for partitioning and clustering evaluation using **Normalized Mutual Information (NMI)** and **Adjusted Rand Index (ARI)**.
 
-## Installation
-
-Install the core scientific Python dependencies:
-
-```bash
-pip install numpy pandas scipy scikit-learn matplotlib openpyxl
-```
-
-For the comparison notebooks and optional dataset loaders:
-
-```bash
-pip install lumbermark ucimlrepo
-```
 
 ## Usage
 
@@ -40,7 +27,7 @@ pip install lumbermark ucimlrepo
 
 Comparison of GA-based clustering (`GA_NMI`, `GA_ARI`) against Lumbermark (`LM_NMI`, `LM_ARI`) across benchmark datasets:
 
-| Dataset | K | GA_NMI | GA_ARI | LM_NMI | LM_ARI |
+| Dataset | K | GA-MHP (NMI) | GA-MHP (ARI) | LUMBERMARK (NMI) | LUMBERMARK (ARI) |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | Two Moons | 2 | 1.00 | 1.00 | 1.00 | 1.00 |
 | Two Circles | 2 | 1.00 | 1.00 | 1.00 | 1.00 |
