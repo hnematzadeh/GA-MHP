@@ -25,7 +25,7 @@ Implementation and benchmarking code for **GA-MHP** (Genetic Algorithm and Manif
 
 ## Reference Benchmark Results (NMI & ARI)
 
-Comparison of GA-based clustering (`GA_NMI`, `GA_ARI`) against Lumbermark (`LM_NMI`, `LM_ARI`) across benchmark datasets:
+Comparison of NMI and ARI scores achieved by GA-MHP and Lumbermark across benchmark datasets.
 
 | Dataset | K | GA-MHP (NMI) | GA-MHP (ARI) | LUMBERMARK (NMI) | LUMBERMARK (ARI) |
 | :--- | :---: | :---: | :---: | :---: | :---: |
